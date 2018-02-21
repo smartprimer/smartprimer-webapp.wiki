@@ -6,7 +6,7 @@ Taking the idea from the Diamond Age, Smart Primer is a tablet-based engaging ed
 
 ## How to install Smart Primer?
 
-Open the website (https://primer-archimedes.firebaseapp.com/) from the Chrome browser on an Android tablet. Click the setting button in the browser and choose "Add to Homescreen". This will automatically turn the website into an application on your Android desktop. Then you can start to play with the application! Make sure to turn on the volume.
+Open the website (http://smartprimer.org/indexWithAda.html) from the Chrome browser on an Android tablet. Click the setting button in the browser and choose "Add to Homescreen". This will automatically turn the website into an application on your Android desktop. Then you can start to play with the application! Make sure to turn on the volume.
 
 
 ## Onboarding

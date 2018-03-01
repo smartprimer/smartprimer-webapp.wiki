@@ -4,11 +4,6 @@ Welcome to the Smart Primer wiki! This wiki contains documentation for the Smart
 
 Taking the idea from the Diamond Age, Smart Primer is a tablet-based engaging educational narrative that incorporates fun learning activities. This narrative runs on a tablet that students take with them out into the world, rather than staying tethered to a desk. In doing so, we could incorporate context, such as physical surroundings, location, and even the students own learning abilities to deliver personalized, engaging content.
 
-## How to install Smart Primer?
-
-Open the website (http://smartprimer.org/indexWithAda.html) from the Chrome browser on an Android tablet. Click the setting button in the browser and choose "Add to Homescreen". This will automatically turn the website into an application on your Android desktop. Then you can start to play with the application! Make sure to turn on the volume.
-
-
 ## Onboarding
 
 We use the following tools for communication. Contact Sherry for permissions if needed.
